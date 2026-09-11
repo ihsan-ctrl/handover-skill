@@ -28,6 +28,7 @@ These are the things that leak. Go through the session against each one:
 | **Research / analysis** | Did I evaluate options, vendors, costs, or tradeoffs that were never written to a file? |
 | **Decisions the user made** | Did they decide something verbally? Is the decision AND their reasoning recorded? |
 | **Corrections** | Did I make a claim that turned out wrong? Is the correction recorded so it is not re-made? |
+| **Steering** | Did the user have to tell me something they have told me before? Record it as a recurrence, naming the rule that should have caught it. |
 | **Verified facts** | Did I check something against a live system (DB, API, repo)? Is the finding recorded **with its verification date**? |
 | **Deliberate omissions** | Was something withheld from a shared surface? Is the reason recorded so a future session does not leak it? |
 | **Waiting-on** | What is blocked, on whom, since when? |
@@ -71,7 +72,14 @@ Then tell the user to clear. **A skill cannot clear the context itself.** That i
 ## Quick reference
 
 ```
-locate → sweep 8 categories → write gaps → revise in place → memory → commit → verdict
+locate → sweep 9 categories → write gaps → revise in place → memory → commit → verdict
 ```
 
 The sweep is the part that matters. Everything else is bookkeeping.
+
+## Related
+
+**Steering** feeds the [retro skill](https://github.com/ihsan-ctrl/retro-skill).
+Handover records a recurrence the moment it happens. Retro reads across sessions,
+counts how often each one recurs, and decides whether the rule needs moving to a
+stronger layer. Record the signal here, act on the pattern there.
